@@ -3,185 +3,44 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bowen Zhao | Computer Science and Mathematics at WashU</title>
-  <meta name="description" content="Bowen Zhao is an undergraduate at Washington University in St. Louis studying generalization under distribution shift, reinforcement learning, and language model alignment.">
-  <meta name="theme-color" content="#fbfbf8">
+  <title>Bowen Zhao</title>
+  <meta name="description" content="Bowen Zhao, an undergraduate studying computer science and mathematics at Washington University in St. Louis. Research, projects, and CV.">
+  <link rel="canonical" href="https://bowenzhaosh.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bowen Zhao | Washington University in St. Louis">
-  <meta property="og:description" content="Machine learning research, papers, code, and CV.">
+  <meta property="og:description" content="Research, projects, and CV.">
   <meta property="og:url" content="https://bowenzhaosh.github.io/">
-  <link rel="canonical" href="https://bowenzhaosh.github.io/">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
-<body id="home">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="masthead">
-    <a class="mark" href="#home" aria-label="Bowen Zhao, top of page">bz.</a>
+<body>
+  <a class="skip" href="#index">Skip to content</a>
+  <header>
     <nav aria-label="Main navigation">
-      <a href="#research">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#about">About</a>
-      <a class="cv" href="assets/CV.pdf" aria-label="View CV (PDF)">CV <span aria-hidden="true">↗</span></a>
+      <a href="index.html" aria-current="page">Bowen Zhao</a>
+      <a href="research.html">Research</a>
+      <a href="blog.html">Blog</a>
+      <a href="assets/CV.pdf">CV</a>
     </nav>
   </header>
-  <main id="main">
-    <div class="intro">
-      <div>
-        <h1>Bowen Zhao</h1>
-        <div class="contact">
-          <a href="mailto:zhao.b@wustl.edu">zhao.b@wustl.edu</a>
-          <a href="https://github.com/bowenzhaosh">GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="bio">
-        <p>I’m an undergraduate studying computer science and mathematics at <a href="https://washu.edu/">Washington University in St. Louis</a>.</p>
-        <p>I study how machine learning models generalize to new data. Lately I’ve been asking when a model learns more from a noisy label than from the probabilities that generated it.</p>
-      </div>
-    </div>
-
-    <section id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Selected research</h2>
-      <article class="study">
-        <div class="copy">
-          <p class="status">RoboPAD Workshop at NeurIPS 2026 · Poster</p>
-          <h3>Beyond Pessimism and Diversity: What Critic Ensembles Regularize in Offline-to-Online RL</h3>
-          <p>In reinforcement learning, a critic estimates the value of an action. I tested how the number of critics affects the benefit of dropout across 86 runs. On the Adroit Pen task, dropout helped most with two critics. The Door task showed no consistent trend.</p>
-          <p class="links">
-            <a href="https://openreview.net/forum?id=3TJ3V5RBiF">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://robotpad2026.github.io/accepted-papers.html">Workshop <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/bowenzhaosh/rlpd-ensemble-sensitivity">Code &amp; results <span aria-hidden="true">↗</span></a>
-          </p>
-        </div>
-        <figure>
-          <figcaption>Adroit Pen <span>Median score</span></figcaption>
-          <svg class="chart" viewBox="0 0 292 190" role="img" aria-labelledby="pen-title pen-desc">
-            <title id="pen-title">Median score by number of critics on Adroit Pen</title>
-            <desc id="pen-desc">With 2, 4, 6 and 10 critics, median scores with dropout were 0.73, 0.78, 0.77 and 0.79. Without dropout the scores were 0.53, 0.68, 0.76 and 0.79. Scores rounded to two decimals.</desc>
-            <g class="key">
-              <path class="accent" d="M22 15h20"/><circle class="dot" cx="32" cy="15" r="3.7"/>
-              <text x="50" y="19">Dropout</text>
-              <path class="comparison" d="M145 15h22"/><rect class="square" x="152" y="11.5" width="7" height="7"/>
-              <text x="175" y="19">No dropout</text>
-            </g>
-            <g class="grid"><path d="M39 39H275M39 74H275M39 109H275M39 144H275"/></g>
-            <g text-anchor="end">
-              <text x="30" y="43">0.8</text><text x="30" y="78">0.7</text>
-              <text x="30" y="113">0.6</text><text x="30" y="148">0.5</text>
-            </g>
-            <path class="comparison" d="M46 133.5L102 81 158 53 270 42.5"/>
-            <g class="square">
-              <rect x="42.5" y="130" width="7" height="7"/><rect x="98.5" y="77.5" width="7" height="7"/>
-              <rect x="154.5" y="49.5" width="7" height="7"/><rect x="266.5" y="39" width="7" height="7"/>
-            </g>
-            <path class="accent" d="M46 63.5L102 46 158 49.5 270 42.5"/>
-            <g class="dot">
-              <circle cx="46" cy="63.5" r="4"/><circle cx="102" cy="46" r="4"/>
-              <circle cx="158" cy="49.5" r="4"/><circle cx="270" cy="42.5" r="4"/>
-            </g>
-            <g text-anchor="middle">
-              <text x="46" y="161">2</text><text x="102" y="161">4</text>
-              <text x="158" y="161">6</text><text x="270" y="161">10</text>
-              <text x="158" y="183">Number of critics</text>
-            </g>
-          </svg>
-        </figure>
-      </article>
-
-      <article class="study">
-        <div class="copy">
-          <p class="status">Manuscript under review</p>
-          <h3>Separating Supervision Randomness in Prior-Data Fitted Networks</h3>
-          <p>I compared four ways to train networks on simulated tasks while keeping the expected loss fixed. Training on probabilities instead of sampled labels improved predictions on the original distribution. The advantage reversed when I changed the coefficients that generated the data.</p>
-          <p class="links"><a href="https://github.com/bowenzhaosh/pfn-supervision">Code &amp; results <span aria-hidden="true">↗</span></a></p>
-        </div>
-        <figure>
-          <figcaption>Change in predictive KL <span>Nats per query</span></figcaption>
-          <svg class="chart" viewBox="0 0 292 190" role="img" aria-labelledby="kl-title kl-desc">
-            <title id="kl-title">Effect of training on component probabilities in place of sampled labels</title>
-            <desc id="kl-desc">Across five paired seeds, predictive KL decreased by 0.00975 on the training distribution, increased by 0.00413 under coefficient shift, and decreased by 0.00339 under covariance shift. Lower is better.</desc>
-            <path class="grid" d="M183 17v129"/>
-            <g class="key">
-              <text x="4" y="25">Training distribution</text>
-              <text x="4" y="71">Coefficient shift</text>
-              <text x="4" y="117">Covariance shift</text>
-            </g>
-            <g text-anchor="end" class="numbers">
-              <text x="288" y="25">−0.00975</text><text x="288" y="71">+0.00413</text><text x="288" y="117">−0.00339</text>
-            </g>
-            <g class="bars">
-              <rect x="7.5" y="32" width="175.5" height="10"/>
-              <rect class="increase" x="183" y="78" width="74.34" height="10"/>
-              <rect x="121.98" y="124" width="61.02" height="10"/>
-            </g>
-            <text x="183" y="161" text-anchor="middle">0</text>
-            <text x="146" y="183" text-anchor="middle">Five paired seeds · Lower is better</text>
-          </svg>
-        </figure>
-      </article>
-    </section>
-
-    <section id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      <article class="entry">
-        <p class="date">Sep 2026</p>
-        <div>
-          <h3>Context compression for sequential tasks</h3>
-          <p>With guidance from Prof. Tsachy Weissman at Stanford, I explored how much information from earlier tasks a model needs to solve later ones.</p>
-        </div>
-      </article>
-      <article class="entry">
-        <p class="date">May to Aug 2026</p>
-        <div>
-          <h3>Zhejiang University</h3>
-          <p>With Prof. Kun Kuang as my advisor, I led a study of training targets for prior-data fitted networks. I built a Bayesian reference model and compared three targets on 92 real-world regression datasets. None had a clear advantage in average log loss.</p>
-        </div>
-      </article>
-      <article class="entry">
-        <p class="date">Feb to May 2026</p>
-        <div>
-          <h3>Washington University in St. Louis</h3>
-          <p>My work on critic ensembles began as a project for CSE 5100. I tested whether making value estimates less sensitive to small changes in an action could explain why dropout helped on Pen.</p>
-        </div>
-      </article>
-      <article class="entry">
-        <p class="date">Jan to Mar 2026</p>
-        <div>
-          <h3>Language model alignment</h3>
-          <p>I worked remotely with Prof. Xiyang Hu at Arizona State University to replicate a method for weighting individual tokens during preference training (TI-DPO). With a 7-billion-parameter model, uniform token weights achieved 60.3% preference accuracy, compared with 57.0% for the proposed weights.</p>
-        </div>
-      </article>
-      <article class="entry">
-        <p class="date">Jun to Aug 2025</p>
-        <div>
-          <h3>Westlake University</h3>
-          <p>In Prof. Yifan Yang’s lab, I used a mathematical model of aging to study changes in protein levels and predict drug effects from proteomics data and clinical trial metadata.</p>
-        </div>
-      </article>
-      <article class="entry" id="projects">
-        <p class="date">2026</p>
-        <div>
-          <h3>CivDev</h3>
-          <p>I led 13 volunteers building a benchmark for multi-agent economic planning in <i>Civilization VI</i>.</p>
-        </div>
-      </article>
-    </section>
-
-    <section id="about" aria-labelledby="about-title">
-      <h2 id="about-title">About me</h2>
-      <div class="entry" id="background">
-        <p class="date">WashU · Class of 2028</p>
-        <div>
-          <p>I’m from Shanghai. I started college as a biology major and spent a summer modeling aging at Westlake. I loved how much a few equations could tell us about biology. That summer led me to switch to computer science and mathematics.</p>
-          <p>Outside of research, I play piano and violin. I’m also up for a game of soccer or badminton.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <span>© 2026 Bowen Zhao</span>
-    <a href="mailto:zhao.b@wustl.edu">zhao.b@wustl.edu</a>
-    <a href="assets/CV.pdf" download="Bowen_Zhao_CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
-  </footer>
+  <div class="page">
+    <aside aria-label="Profile">
+      <strong>Bowen Zhao</strong>
+      <p>Undergraduate at WashU<br>Computer Science and Mathematics</p>
+      <a href="mailto:zhao.b@wustl.edu">zhao.b@wustl.edu</a>
+      <a href="https://github.com/bowenzhaosh">GitHub</a>
+      <a href="assets/CV.pdf">CV (PDF)</a>
+    </aside>
+    <main id="index">
+      <h1>About Me</h1>
+      <p>Hello! I’m Bowen, a third-year undergraduate studying computer science and mathematics at <a href="https://washu.edu/">Washington University in St. Louis</a>. I started college as a biology major and was fortunate to spend the summer of 2025 working with <a href="https://yifanlab.org/">Yifan Yang</a> at Westlake University on the systems biology of aging.</p>
+      <p>At WashU, I took courses in deep reinforcement learning and <a href="research.html#spatial-coding">information theory</a>. In the summer of 2026, I worked with <a href="https://kunkuang.github.io/">Kun Kuang</a> at Zhejiang University on tabular foundation models. I’m now studying the <a href="research.html#patch-statistics">local statistics of generated images</a> with <a href="https://pages.ucsd.edu/~ztu/">Zhuowen Tu</a> at UC San Diego.</p>
+      <p>Outside of academics, I enjoy soccer, badminton, piano, and violin.</p>
+      <h2>News</h2>
+      <ul class="news">
+        <li><strong>Oct 2026</strong> &nbsp;My <a href="research.html#critics">paper on critic ensembles</a> was accepted as a poster at the <a href="https://robotpad2026.github.io/accepted-papers.html">RoboPAD Workshop at NeurIPS 2026</a>.</li>
+      </ul>
+    </main>
+  </div>
 </body>
 </html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Bowen Zhao</title>
+  <meta name="description" content="Papers and projects by Bowen Zhao on machine learning, image statistics, and information theory.">
+  <link rel="canonical" href="https://bowenzhaosh.github.io/research.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip" href="#research">Skip to content</a>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Bowen Zhao</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="blog.html">Blog</a>
+      <a href="assets/CV.pdf">CV</a>
+    </nav>
+  </header>
+  <div class="page">
+    <aside aria-label="Profile">
+      <strong>Bowen Zhao</strong>
+      <p>Undergraduate at WashU<br>Computer Science and Mathematics</p>
+      <a href="mailto:zhao.b@wustl.edu">zhao.b@wustl.edu</a>
+      <a href="https://github.com/bowenzhaosh">GitHub</a>
+      <a href="assets/CV.pdf">CV (PDF)</a>
+    </aside>
+    <main id="research">
+      <h1 class="visually-hidden">Research</h1>
+      <h2 id="papers">Papers</h2>
+      <article id="critics">
+        <h3>1. Beyond Pessimism and Diversity: What Critic Ensembles Regularize in Offline-to-Online RL</h3>
+        <p class="details">Bowen Zhao · Poster at the <a href="https://robotpad2026.github.io/accepted-papers.html">RoboPAD Workshop at NeurIPS 2026</a></p>
+        <p>For a deep reinforcement learning course at WashU, I studied how the number of critics affects the benefit of dropout in <a href="https://proceedings.mlr.press/v202/ball23a.html">RLPD (Ball et al., 2023)</a>. On the Adroit Pen task, dropout improved performance with two critics and made little difference with ten.</p>
+        <p class="links"><a href="https://openreview.net/forum?id=3TJ3V5RBiF">Paper</a> | <a href="https://github.com/bowenzhaosh/rlpd-ensemble-sensitivity">Code</a></p>
+      </article>
+      <article id="pfn">
+        <h3>2. Separating Supervision Randomness in Prior-Data Fitted Networks</h3>
+        <p class="details">First author · Manuscript under review</p>
+        <p>In summer 2026, I worked with <a href="https://kunkuang.github.io/">Kun Kuang</a> at Zhejiang University to study how training targets affect generalization. In our simulations, training on probabilities gave lower log loss on the original distribution, but sampled labels worked better when the underlying coefficients changed.</p>
+        <p class="links"><a href="https://github.com/bowenzhaosh/pfn-supervision">Code</a></p>
+      </article>
+      <h2 id="projects">Projects in Progress</h2>
+      <article id="patch-statistics">
+        <h3>1. Patch Statistics in Generated Images</h3>
+        <p class="details">I’m working with <a href="https://pages.ucsd.edu/~ztu/">Zhuowen Tu</a> at UC San Diego on a follow-up to <a href="https://openreview.net/forum?id=80jkP3BMjb">RealSynz</a>.</p>
+      </article>
+      <article id="civ-bench">
+        <h3>2. Civ-bench</h3>
+        <p class="details">Project Lead</p>
+      </article>
+      <h2 id="earlier-projects">Earlier Projects</h2>
+      <article id="spatial-coding">
+        <h3>1. Low-Rate Compression of a Two-Dimensional Binary Random Field with Wasserstein Distortion</h3>
+        <p class="details">Coding &amp; Information Theory course project, WashU · December 2026</p>
+        <p>How much of an image do you need to transmit to reproduce its local patch statistics? For a grid of independent fair bits, I found a sharp threshold in patch size. The rate needed for vanishing distortion jumps from zero to one bit per pixel.</p>
+        <p class="links"><a href="assets/spatial-coding.pdf">Full report (PDF)</a></p>
+      </article>
+      <article id="context-compression">
+        <h3>2. Context Compression for Sequential Tasks</h3>
+        <p class="details">September 2026</p>
+        <p>With guidance from <a href="https://web.stanford.edu/~tsachy/">Tsachy Weissman</a> at Stanford, I explored how much information a model needs to retain from earlier tasks to solve the next one.</p>
+      </article>
+      <article id="tidpo">
+        <h3>3. Replicating TI-DPO</h3>
+        <p class="details">January to March 2026</p>
+        <p>I worked with <a href="https://xiyanghu.github.io/">Xiyang Hu</a> at Arizona State University to replicate TI-DPO on a language model with 7 billion parameters. The method gives some tokens more weight than others when learning from human preferences.</p>
+        <p class="links"><a href="https://arxiv.org/abs/2505.19653">Original paper</a></p>
+      </article>
+    </main>
+  </div>
+</body>
+</html>
