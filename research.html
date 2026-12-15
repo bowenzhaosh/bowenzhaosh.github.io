@@ -6,7 +6,6 @@
   <title>Research | Bowen Zhao</title>
   <meta name="description" content="Papers and projects by Bowen Zhao on machine learning, image statistics, and information theory.">
   <link rel="canonical" href="https://bowenzhaosh.github.io/research.html">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
@@ -33,7 +32,8 @@
       <article id="critics">
         <h3>1. Beyond Pessimism and Diversity: What Critic Ensembles Regularize in Offline-to-Online RL</h3>
         <p class="details">Bowen Zhao · Poster at the <a href="https://robotpad2026.github.io/accepted-papers.html">RoboPAD Workshop at NeurIPS 2026</a></p>
-        <p>For a deep reinforcement learning course at WashU, I studied how the number of critics affects the benefit of dropout in <a href="https://proceedings.mlr.press/v202/ball23a.html">RLPD (Ball et al., 2023)</a>. On the Adroit Pen task, dropout improved performance with two critics and made little difference with ten.</p>
+        <p class="details">Course project for CSE5100 Deep Reinforcement Learning at WashU</p>
+        <p>I tested whether dropout and larger critic ensembles help <a href="https://proceedings.mlr.press/v202/ball23a.html">RLPD (Ball et al., 2023)</a> by smoothing the average Q-function that guides policy updates. On Adroit Pen, dropout made the two-critic ensemble less sensitive to small changes in action. Without target minimization or dropout, Q-values grew so large that even a failing critic looked smooth after normalization.</p>
         <p class="links"><a href="https://openreview.net/forum?id=3TJ3V5RBiF">Paper</a> | <a href="https://github.com/bowenzhaosh/rlpd-ensemble-sensitivity">Code</a></p>
       </article>
       <article id="pfn">
@@ -50,6 +50,7 @@
       <article id="civ-bench">
         <h3>2. Civ-bench</h3>
         <p class="details">Project Lead</p>
+        <p>We’re building a benchmark based on <em>Civilization VI</em> to test how well a team of agents coordinates economic decisions across cities.</p>
       </article>
       <h2 id="earlier-projects">Earlier Projects</h2>
       <article id="spatial-coding">
