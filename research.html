@@ -33,13 +33,13 @@
         <h3>1. Beyond Pessimism and Diversity: What Critic Ensembles Regularize in Offline-to-Online RL</h3>
         <p class="details">Bowen Zhao · Poster at the <a href="https://robotpad2026.github.io/accepted-papers.html">RoboPAD Workshop at NeurIPS 2026</a></p>
         <p class="details">Course project for CSE5100 Deep Reinforcement Learning at WashU</p>
-        <p>I tested whether dropout and larger critic ensembles help <a href="https://proceedings.mlr.press/v202/ball23a.html">RLPD (Ball et al., 2023)</a> by smoothing the average Q-function that guides policy updates. On Adroit Pen, dropout made the two-critic ensemble less sensitive to small changes in action. Without target minimization or dropout, Q-values grew so large that even a failing critic looked smooth after normalization.</p>
+        <p>On Adroit Pen, adding dropout to a two-critic <a href="https://proceedings.mlr.press/v202/ball23a.html">RLPD</a> ensemble closed 77% of the median score gap to ten critics. Both dropout and larger ensembles reduced the normalized action sensitivity of the Q-function that guides policy updates.</p>
         <p class="links"><a href="https://openreview.net/forum?id=3TJ3V5RBiF">Paper</a> | <a href="https://github.com/bowenzhaosh/rlpd-ensemble-sensitivity">Code</a></p>
       </article>
       <article id="pfn">
         <h3>2. Separating Supervision Randomness in Prior-Data Fitted Networks</h3>
         <p class="details">First author · Manuscript under review</p>
-        <p>In summer 2026, I worked with <a href="https://kunkuang.github.io/">Kun Kuang</a> at Zhejiang University to study how training targets affect generalization. In our simulations, training on probabilities gave lower log loss on the original distribution, but sampled labels worked better when the underlying coefficients changed.</p>
+        <p>We isolated the effect of label sampling on PFN generalization while holding expected cross-entropy fixed. In controlled simulations, sampling labels lowered log loss under a coefficient shift but raised it on the training distribution and under a covariance shift.</p>
         <p class="links"><a href="https://github.com/bowenzhaosh/pfn-supervision">Code</a></p>
       </article>
       <h2 id="projects">Projects in Progress</h2>
@@ -56,18 +56,13 @@
       <article id="spatial-coding">
         <h3>1. Low-Rate Compression of a Two-Dimensional Binary Random Field with Wasserstein Distortion</h3>
         <p class="details">Coding &amp; Information Theory course project, WashU · December 2026</p>
-        <p>How much of an image do you need to transmit to reproduce its local patch statistics? For a grid of independent fair bits, I found a sharp threshold in patch size. The rate needed for vanishing distortion jumps from zero to one bit per pixel.</p>
+        <p>For a grid of independent fair bits, let <i>m</i> be the patch area and <i>n</i> the number of patch locations per window. I proved that as <i>m</i>/log<sub>2</sub>&nbsp;<i>n</i> → <i>c</i>, the minimum rate for vanishing Wasserstein distortion is zero for 0&nbsp;&lt;&nbsp;<i>c</i>&nbsp;≤&nbsp;1 and one bit per pixel for <i>c</i>&nbsp;&gt;&nbsp;1.</p>
         <p class="links"><a href="assets/spatial-coding.pdf">Full report (PDF)</a></p>
       </article>
-      <article id="context-compression">
-        <h3>2. Context Compression for Sequential Tasks</h3>
-        <p class="details">September 2026</p>
-        <p>With guidance from <a href="https://web.stanford.edu/~tsachy/">Tsachy Weissman</a> at Stanford, I explored how much information a model needs to retain from earlier tasks to solve the next one.</p>
-      </article>
       <article id="tidpo">
-        <h3>3. Replicating TI-DPO</h3>
-        <p class="details">January to March 2026</p>
-        <p>I worked with <a href="https://xiyanghu.github.io/">Xiyang Hu</a> at Arizona State University to replicate TI-DPO on a language model with 7 billion parameters. The method gives some tokens more weight than others when learning from human preferences.</p>
+        <h3>2. Evaluating TI-DPO on LLaMA-7B</h3>
+        <p class="details">With <a href="https://xiyanghu.github.io/">Xiyang Hu</a> at Arizona State University · 2026</p>
+        <p>I benchmarked two TI-DPO variants on 2,048 held-out Anthropic HH preference pairs. A simpler TDPO2 baseline with uniform token weights ranked responses more accurately under all three scoring rules.</p>
         <p class="links"><a href="https://arxiv.org/abs/2505.19653">Original paper</a></p>
       </article>
     </main>
